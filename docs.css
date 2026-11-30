@@ -1,0 +1,39 @@
+/* Shared style for Daily Five's info pages (support, privacy, 404). */
+:root{--paper:#f3eee4;--paper2:#e9e2d4;--ink:#1c1b18;--muted:#6e685d;--soft:#cfc6b4;--accent:#d9442a;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#171613;--paper2:#22201b;--ink:#ece5d6;--muted:#9a9384;--soft:#3a372f;--accent:#ef5a3c;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px;width:100%}
+.mono{font-family:Consolas,ui-monospace,monospace}
+
+.site-head{border-bottom:3px double var(--ink)}
+.site-head .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-top:18px;padding-bottom:12px}
+.brand{font-weight:700;font-size:26px;letter-spacing:-.6px;color:var(--ink);text-decoration:none}
+.brand i{color:var(--accent)}
+.nav{display:flex;gap:16px}
+.nav a{font:700 12px Consolas,ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:4px 0;border-bottom:1.5px solid transparent}
+.nav a:hover,.nav a[aria-current="page"]{border-bottom-color:var(--accent)}
+
+main.doc{flex:1;padding-top:28px;padding-bottom:48px}
+h1{font-size:40px;line-height:1.08;margin:0 0 6px;letter-spacing:-1px}
+h2{font-size:20px;margin:32px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
+.updated{color:var(--muted);font:13px Consolas,ui-monospace,monospace;margin:0 0 8px}
+p,li{color:var(--muted)} b{color:var(--ink)}
+
+details{border-bottom:1px solid var(--soft)}
+summary{cursor:pointer;padding:12px 28px 12px 0;font-weight:700;color:var(--ink);list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font:700 18px Consolas,ui-monospace,monospace;color:var(--accent)}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 14px}
+
+.contact{margin-top:36px;padding:16px 18px;border:1.5px solid var(--ink)}
+.contact p{margin:6px 0 0}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font:700 16px system-ui,sans-serif;padding:12px 18px;border-radius:4px}
+.btn:hover{background:var(--accent)}
+
+.site-foot{border-top:1px solid var(--soft)}
+.site-foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:14px;padding-bottom:28px;font-size:13px;color:var(--muted)}
+.site-foot a{color:var(--muted)}
+@media (max-width:420px){.nav{gap:12px}.brand{font-size:22px}h1{font-size:34px}}

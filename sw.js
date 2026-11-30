@@ -1,7 +1,7 @@
 // Network-first service worker: works offline, always picks up updates when online.
 // Bump CACHE whenever you upload a new version, so old copies get cleaned up.
-const CACHE = "dailyfive-v3";
-const FILES = ["./", "./index.html", "./privacy.html", "./icon.svg", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest"];
+const CACHE = "dailyfive-v4";
+const FILES = ["./", "./index.html", "./privacy.html", "./support.html", "./docs.css", "./icon.svg", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
